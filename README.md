@@ -1,7 +1,7 @@
-# CantoDeck — hosted web app
+# CantoDeck (website copy)
 
-**▶ Open the app: [joistad.github.io/cantodeck-app](https://joistad.github.io/cantodeck-app/)**
+**▶ [Open CantoDeck](https://joistad.github.io/cantodeck-app/)**
 
-This public repo only serves the built CantoDeck front end via GitHub Pages. The project itself lives in a private repo.
+CantoDeck turns a list of Chinese words into a ready-made Anki deck, with pronunciation, pictures and animated stroke order.
 
-API calls go to the backend at https://cantodeck.onrender.com (Render free tier: it sleeps after 15 minutes idle, so the first request after a break takes about a minute). The same app is also served directly at that address.
+This repository only holds a copy of the website, published with GitHub Pages. The app itself, how to use it, and its source code are in **[joistad/CantoDeck](https://github.com/joistad/CantoDeck)**. The same app also runs at [cantodeck.onrender.com](https://cantodeck.onrender.com/).
