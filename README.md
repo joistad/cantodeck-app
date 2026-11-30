@@ -4,4 +4,4 @@
 
 This public repo only serves the built CantoDeck front end via GitHub Pages. The project itself lives in a private repo.
 
-Deck generation, voices, previews and downloads need a separate backend that isn't hosted yet, so those features won't work on this page for now.
+API calls go to the backend at https://cantodeck.onrender.com (Render free tier: it sleeps after 15 minutes idle, so the first request after a break takes about a minute). The same app is also served directly at that address.
